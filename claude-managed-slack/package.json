@@ -1,0 +1,26 @@
+{
+  "name": "claude-managed-slack",
+  "version": "2.2.0",
+  "description": "Claude-powered Slack agent with full Assistant UI",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.95.0",
+    "@slack/bolt": "^4.7.2",
+    "@slack/web-api": "^7.9.1",
+    "dotenv": "^16.4.5",
+    "slackify-markdown": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.14",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
